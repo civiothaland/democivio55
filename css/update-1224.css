@@ -1,0 +1,49 @@
+/* ฟาร์มและโรงเรือน: ขนาดพอดี */
+html body .farm-section{min-height:0;grid-template-columns:minmax(0,1fr) minmax(0,1fr);max-width:1200px;margin:56px auto;border-radius:24px;overflow:hidden}
+html body .farm-image{min-height:460px}
+html body .farm-copy{padding:40px 44px}
+html body .farm-copy h2{font-size:clamp(26px,2.5vw,34px);line-height:1.35;margin:8px 0 14px}
+html body .farm-services>div{padding-block:10px}
+/* พื้นที่ใช้งาน */
+html body .use-cases{padding-block:56px}
+html body .use-case{min-height:0;padding:22px}
+/* พันธมิตร: เลื่อนวนต่อเนื่อง */
+.partners.is-marquee ul{display:flex;width:max-content;gap:0;margin-bottom:12px;animation:pmq 45s linear infinite}
+.partners.is-marquee ul.rev{animation-direction:reverse}
+.partners.is-marquee li{width:160px;flex:none;margin-right:12px}
+.pmq{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+@keyframes pmq{to{transform:translateX(-50%)}}
+/* ผลลัพธ์: เล็กลง โทนเดียวกับเว็บ */
+html body .impact{padding:48px 0;background:#163b2d;color:#f6f4ed}
+html body .impact .page-width{max-width:920px}
+html body .impact h2{font-size:clamp(22px,2.2vw,30px);margin:6px 0 24px;color:#f6f4ed}
+html body .impact h2 br{display:none}
+html body .impact-kicker{color:#b8d66b}
+html body .impact-grid{gap:12px;margin-bottom:10px;text-align:center}
+html body .impact-grid div{padding:18px 16px;border:0;border-radius:16px;background:#f6f4ed}
+html body .impact-grid small{color:#6b7d48}
+html body .impact-grid strong{font-size:clamp(22px,2.3vw,30px);margin:4px 0;color:#163b2d}
+html body .impact-grid span{color:#56655c;font-size:14px}
+html body .impact .rm{color:#dbe7d5}
+/* มาสคอต: หายใจ โยกตัว และไหว้ */
+html body .hero-sprout img,html body .gratitude-mascot img{transform-origin:50% 97%;animation:civioLive 7s ease-in-out infinite!important}
+html body .hero-sprout{pointer-events:auto;cursor:pointer}
+html body .hero-sprout.hop img{animation:civioHop .8s ease!important}
+@keyframes civioLive{0%,100%{transform:none}12%{transform:scale(.99,1.015)}25%{transform:rotate(-2deg)}38%{transform:scale(1.012,.99)}50%{transform:rotate(2deg) scale(.99,1.015)}62%{transform:none}72%,78%{transform:translateY(2%) scale(1.025,.955)}88%{transform:translateY(-1.5%) scale(.99,1.012)}}
+@keyframes civioHop{20%{transform:scale(1.07,.9)}50%{transform:translateY(-12%) scale(.95,1.06)}75%{transform:scale(1.04,.95)}}
+@media(max-width:860px){html body .farm-section{grid-template-columns:1fr;margin:32px 14px}html body .farm-image{min-height:260px}html body .farm-copy{padding:28px 20px}}
+@media(prefers-reduced-motion:reduce){.partners.is-marquee ul{animation:none}.pmq{overflow-x:auto}html body .hero-sprout img,html body .gratitude-mascot img{animation:none!important}}
+/* วิดีโอช่วงล่างของหน้าเครื่อง CiViO */
+.civio-film{padding:64px 20px;background:#163b2d;text-align:center;color:#f6f4ed;scroll-margin-top:80px}
+.civio-film-in{max-width:880px;margin:0 auto}
+html body .civio-film h2{margin:0 0 8px;font-size:clamp(24px,2.8vw,36px);line-height:1.35;color:#f6f4ed}
+.civio-film p{margin:0 0 26px;color:#c9dcbf}
+.civio-film-frame{aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#000;border:6px solid #f6f4ed;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.civio-film-frame iframe{display:block;width:100%;height:100%;border:0}
+.civio-film a{display:inline-block;margin-top:18px;color:#b8d66b;font-size:14px}
+@media(max-width:560px){.civio-film{padding:40px 14px}.civio-film-frame{border-width:3px;border-radius:12px}}
+
+.pg-toc{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:22px 16px 6px}
+html body .pg-toc a{padding:9px 18px;border:1px solid #d8e3cc;border-radius:999px;background:#fffefa;color:#1c4934;font-size:14px;font-weight:600;text-decoration:none;transition:background .2s,color .2s}
+html body .pg-toc a:hover,html body .pg-toc a:focus-visible{background:#163b2d;color:#d9ef79}
+#about-machine,#soil-value,#models,#iot,#system,#how-to-use{scroll-margin-top:90px}
